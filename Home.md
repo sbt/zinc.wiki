@@ -3,7 +3,7 @@ Welcome to the zinc wiki!
 
 ## Who's using zinc?
 
-- [sbt](https://github.com/sbt/sbt) as of 1.0.x, sbt is moving to use zinc 1.0.0-M1
+- [sbt](https://github.com/sbt/sbt) is moving to use zinc 1.0.0-M1 for 1.0.x branch
 
 The following are list of tools that uses older zinc artifacts or republished sbt compiler.
 
