@@ -12,5 +12,6 @@ The following are list of tools that uses older zinc artifacts or republished sb
 - [Gatling](https://github.com/gatling/gatling) [usage](https://github.com/gatling/gatling/blob/v2.2.0/gatling-compiler/src/main/scala/io/gatling/compiler/ZincCompiler.scala)
 - [Pants](https://github.com/pantsbuild/pants)  [usage](https://github.com/pantsbuild/pants/tree/v1.0.0/src/scala/org/pantsbuild/zinc)
 - [lein-zinc](https://github.com/k2n/lein-zinc)
+- [scaled/scala-compiler](https://github.com/scaled/scala-compiler)
 - [Gradle](https://github.com/gradle/gradle) by option
 - [Scala plugin for IntelliJ IDEA](https://github.com/JetBrains/intellij-scala) by option
