@@ -1,4 +1,4 @@
-This is a document explaining the use of labels in the issue tracker.
+This is a document explaining the use of labels in the issue tracker and PR tab.
   
 * [binary api](https://github.com/sbt/zinc/labels/binary%20api): Issues related to any modification of the Zinc binary API.
 * [blocked](https://github.com/sbt/zinc/labels/blocked): Issues that are blocked by external projects/people.
