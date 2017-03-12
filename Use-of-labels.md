@@ -3,7 +3,7 @@ This is a document explaining the use of labels in the issue tracker and PR tab.
 * [binary api](https://github.com/sbt/zinc/labels/binary%20api): Issues related to any modification of the Zinc binary API.
 * [blocked](https://github.com/sbt/zinc/labels/blocked): Issues that are blocked by external projects/people.
 * [bug](https://github.com/sbt/zinc/labels/bug): Bugs in Zinc.
-* [community](https://github.com/sbt/zinc/labels/community): Issues or PRs proposed or contributed by the community.
+* [community](https://github.com/sbt/zinc/labels/community): PRs proposed or contributed by the community.
 * [discussion](https://github.com/sbt/zinc/labels/discussion): Issues that are either controversial or whose discussion concerns a design decision.
 * [docs](https://github.com/sbt/zinc/labels/docs): Issues whose contents detail public and non-public documentation of Zinc. Usually helpful for contributors to get to know how Zinc works.
 * [easy](https://github.com/sbt/zinc/labels/easy): Issues that are low-hanging fruit and a good start for new contributors.
