@@ -8,7 +8,7 @@ This is a document explaining the use of labels in the issue tracker and PR tab.
 * [docs](https://github.com/sbt/zinc/labels/docs): Issues whose contents detail public and non-public documentation of Zinc. Usually helpful for contributors to get to know how Zinc works.
 * [easy](https://github.com/sbt/zinc/labels/easy): Issues that are low-hanging fruit and a good start for new contributors.
 * [enhancement](https://github.com/sbt/zinc/labels/enhancement): Issues that propose enhancements to the status quo.
-* [hackathon](https://github.com/sbt/zinc/labels/hackathon): Issues that are primarily targeted to Scala Center hackathons.
+* [spree](https://github.com/sbt/zinc/labels/spree): Issues that are primarily targeted to Scala Center sprees.
 * [feature](https://github.com/sbt/zinc/labels/feature): Issues that propose a new feature.
 * [help wanted](https://github.com/sbt/zinc/labels/help%20wanted): Issues for which the Zinc team is actively looking for external contributors.
 * [in progress](https://github.com/sbt/zinc/labels/in%20progress): Issues whose solution is in progress.
